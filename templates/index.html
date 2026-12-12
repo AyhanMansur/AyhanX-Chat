@@ -162,7 +162,6 @@
         </div>
 
         <div id="messages-area"></div>
-
         <div class="input-bar">
             <button class="attach-btn" onclick="document.getElementById('file-input').click()">📎</button>
             <input type="file" id="file-input" accept="image/*,video/*,audio/*,application/*" multiple>
@@ -446,7 +445,8 @@
 
         // ============================================================
         //  WEBRTC CALL - SIMPLIFIED & LOGGED
-        // ============================================================
+        // ==========
+        // ==================================================
         function sendSignal(payload) {
             const msg = {
                 username: myName,
@@ -706,10 +706,6 @@
             muteBtn.textContent = isMuted ? '🔇' : '🔊';
             muteBtn.classList.toggle('muted', isMuted);
         }
-
-        // ============================================================
-        //  INIT
-        // ============================================================
         usernameInput.focus();
         console.log('💬 WhatsApp clone (host‑only ICE, detailed logging).');
         console.log('ℹ️  If the call still fails, open the browser console and share the logs.');
