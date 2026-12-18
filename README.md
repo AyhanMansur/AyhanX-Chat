@@ -1,7 +1,7 @@
-
 <div align="center">
 
 # 🤖 AyhanX-Chat
+<img width="982" height="743" alt="Screenshot 2026-12-19 011509" src="https://github.com/user-attachments/assets/8e44526f-aafc-4752-bf44-6beb9ecfa9d5" />
 
 ### Real-Time Chat & WebRTC Calling — Deploy Anywhere
 
